@@ -1,4 +1,4 @@
-import type { FieldValidationWash } from "./types";
+import type { FieldValidationWash } from "./types.js";
 
 export interface FieldWashInput {
   value: string | null | undefined;

@@ -1,8 +1,8 @@
 "use client";
 
 import { useFormContext, useWatch, type FieldValues } from "react-hook-form";
-import { resolveFieldWash } from "./field-wash";
-import type { FieldValidationWash } from "./types";
+import { resolveFieldWash } from "./field-wash.js";
+import type { FieldValidationWash } from "./types.js";
 
 export const isValidEmailFormat = (v: string): boolean =>
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
